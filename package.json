@@ -14,7 +14,7 @@
   "author": "风之化身",
   "license": "MIT",
   "dependencies": {
-    "@angular/common": "8.2.14",
+    "@angular/common": "19.2.16",
     "@angular/core": "^8.2.14",
     "@angular/forms": "8.2.14",
     "@delon/abc": "^8.8.0",
